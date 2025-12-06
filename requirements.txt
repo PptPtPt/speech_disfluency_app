@@ -1,0 +1,9 @@
+transformers
+accelerate
+sentencepiece
+torch
+openai-whisper
+fastapi
+uvicorn
+
+python-multipart
